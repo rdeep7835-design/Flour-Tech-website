@@ -1,0 +1,2 @@
+# Flour-Tech-website
+&lt;!DOCTYPE html>&lt;html>&lt;head>&lt;title>Flour Tech Engg. Pvt. Ltd.&lt;/title>&lt;/head>&lt;body> &lt;h2>Flour Tech Engg. Pvt. Ltd.&lt;/h2> &lt;img src="flourmill.jpg" width="300"> &lt;p>Flour Mill Plant, Roller Mill, Maida Plant, Atta Chakki, Suji Plant, Grain Cleaner, Destoner, Vibro, Plansifter, Purifier, Impact Detacher, Bran Finisher, Scourer.&lt;/p> &lt;/body>&lt;/html>
